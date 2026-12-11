@@ -1,0 +1,131 @@
+{
+  "descricao": "Verificação histórica de recuperação documental na base local ampliada. Quatro consultas dirigidas, sem avaliação de geração.",
+  "observacao": "A execução precede a exclusão do regulamento do Centro UNIVERSO Goiânia do índice usado para São Gonçalo. O manifesto_sha256 identifica a configuração efetivamente testada.",
+  "data": "2026-11-22",
+  "manifesto_sha256": "4ffe2a6f1d65ceb3a65ff29a6f7acfda8949e334f0ff668e31f5556b3e7e4470",
+  "modelo_de_embeddings": "intfloat/multilingual-e5-base",
+  "documentos": 7,
+  "blocos": 208,
+  "consultas": [
+    {
+      "pergunta": "Qual é a finalidade do programa de monitoria segundo o regulamento?",
+      "arquivo_esperado": "monitoria_regulamento.md",
+      "resultados": [
+        {
+          "posicao": 1,
+          "arquivo": "monitoria_regulamento.md",
+          "secao": "Regulamento do Programa de Monitoria — página 2",
+          "url": "https://universo.edu.br/wp-content/uploads/2025/05/Regulamento-do-Programa-de-Monitoria.pdf"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "monitoria_regulamento.md",
+          "secao": "Regulamento do Programa de Monitoria — página 2",
+          "url": "https://universo.edu.br/wp-content/uploads/2025/05/Regulamento-do-Programa-de-Monitoria.pdf"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "universo_l_mia_l_2026_2_l_03112026_2_1.md",
+          "secao": "16. MONITORIA",
+          "url": ""
+        },
+        {
+          "posicao": 4,
+          "arquivo": "monitoria_regulamento.md",
+          "secao": "Regulamento do Programa de Monitoria — página 2",
+          "url": "https://universo.edu.br/wp-content/uploads/2025/05/Regulamento-do-Programa-de-Monitoria.pdf"
+        }
+      ]
+    },
+    {
+      "pergunta": "Como se inscrever no concurso de monitoria de São Gonçalo no semestre 2026.2?",
+      "arquivo_esperado": "monitoria_sg_2026_2.md",
+      "resultados": [
+        {
+          "posicao": 1,
+          "arquivo": "monitoria_sg_2026_2.md",
+          "secao": "Edital de Monitoria — São Gonçalo 2026.2 — página 3",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-de-Monitoria-Universo-SG.pdf"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "monitoria_sg_2026_2.md",
+          "secao": "Edital de Monitoria — São Gonçalo 2026.2 — página 2",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-de-Monitoria-Universo-SG.pdf"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "monitoria_sg_2026_2.md",
+          "secao": "Edital de Monitoria — São Gonçalo 2026.2 — página 5",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-de-Monitoria-Universo-SG.pdf"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "monitoria_sg_2026_2.md",
+          "secao": "Edital de Monitoria — São Gonçalo 2026.2 — página 1",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-de-Monitoria-Universo-SG.pdf"
+        }
+      ]
+    },
+    {
+      "pergunta": "Quais são os requisitos do estudante para concorrer à bolsa do Programa de Iniciação Científica 2026/2027?",
+      "arquivo_esperado": "pic_2026_2027.md",
+      "resultados": [
+        {
+          "posicao": 1,
+          "arquivo": "pic_2026_2027.md",
+          "secao": "Edital do Programa de Iniciação Científica 2026/2027 — página 4",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-PIC-UNIVERSO-l-2026.pdf"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "pic_2026_2027.md",
+          "secao": "Edital do Programa de Iniciação Científica 2026/2027 — página 5",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-PIC-UNIVERSO-l-2026.pdf"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "pic_2026_2027.md",
+          "secao": "Edital do Programa de Iniciação Científica 2026/2027 — página 3",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-PIC-UNIVERSO-l-2026.pdf"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "pic_2026_2027.md",
+          "secao": "Edital do Programa de Iniciação Científica 2026/2027 — página 7",
+          "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-PIC-UNIVERSO-l-2026.pdf"
+        }
+      ]
+    },
+    {
+      "pergunta": "Como o Manual para Elaboração de Trabalhos Acadêmicos orienta a apresentar a folha de rosto?",
+      "arquivo_esperado": "meta_universo.md",
+      "resultados": [
+        {
+          "posicao": 1,
+          "arquivo": "meta_universo.md",
+          "secao": "Manual para Elaboração de Trabalhos Acadêmicos (META) — página 12",
+          "url": "https://universo.edu.br/wp-content/uploads/2024/04/Manual-para-elaboracao-de-Trabalhos-Academicos.pdf"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "meta_universo.md",
+          "secao": "Manual para Elaboração de Trabalhos Acadêmicos (META) — página 13",
+          "url": "https://universo.edu.br/wp-content/uploads/2024/04/Manual-para-elaboracao-de-Trabalhos-Academicos.pdf"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "meta_universo.md",
+          "secao": "Manual para Elaboração de Trabalhos Acadêmicos (META) — página 19",
+          "url": "https://universo.edu.br/wp-content/uploads/2024/04/Manual-para-elaboracao-de-Trabalhos-Academicos.pdf"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "meta_universo.md",
+          "secao": "Manual para Elaboração de Trabalhos Acadêmicos (META) — página 6",
+          "url": "https://universo.edu.br/wp-content/uploads/2024/04/Manual-para-elaboracao-de-Trabalhos-Academicos.pdf"
+        }
+      ]
+    }
+  ]
+}

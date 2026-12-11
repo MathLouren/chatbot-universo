@@ -1,0 +1,126 @@
+{
+  "descricao": "Manifesto da base de conhecimento do Chatbot Institucional UNIVERSO. Cada documento em data/documentos pode ter aqui título, origem, URL, data de atualização e categoria. Esses dados aparecem nas fontes de cada resposta (RF04). Arquivos sem entrada no manifesto também são indexados, usando o nome do arquivo como título.",
+  "documentos": [
+    {
+      "arquivo": "grade_curricular.md",
+      "titulo": "Grade curricular",
+      "origem": "Upload administrativo processado com Docling",
+      "url": "",
+      "atualizado_em": "2026-11-07",
+      "categoria": "documento",
+      "extrator": "docling",
+      "original": "uploads/grade_curricular.pdf",
+      "estrutura_json": "grade_curricular.docling.json"
+    },
+    {
+      "arquivo": "calendario_ead_2026_2.md",
+      "titulo": "Calendario ead 2026",
+      "origem": "Upload administrativo processado com Docling",
+      "url": "",
+      "atualizado_em": "2026-11-09",
+      "categoria": "documento",
+      "extrator": "docling",
+      "original": "uploads/calendario_ead_2026_2.pdf",
+      "estrutura_json": "calendario_ead_2026_2.docling.json",
+      "ingestao": {
+        "paginas": 2,
+        "caracteres": 8260,
+        "secoes": 5,
+        "blocos": 9,
+        "blocos_com_tabela": 7,
+        "tokens": 2232,
+        "tokens_por_bloco": 248,
+        "avisos": []
+      }
+    },
+    {
+      "arquivo": "universo_l_mia_l_2026_2_l_03112026_2_1.md",
+      "titulo": "Manual Do Aluno",
+      "origem": "Upload administrativo processado com Docling",
+      "url": "",
+      "atualizado_em": "2026-11-14",
+      "categoria": "documento",
+      "extrator": "docling",
+      "original": "uploads/universo_l_mia_l_2026_2_l_03112026_2_1.pdf",
+      "estrutura_json": "universo_l_mia_l_2026_2_l_03112026_2_1.docling.json",
+      "ingestao": {
+        "paginas": 80,
+        "caracteres": 179464,
+        "secoes": 77,
+        "blocos": 124,
+        "blocos_com_tabela": 15,
+        "tokens": 36337,
+        "tokens_por_bloco": 293,
+        "avisos": []
+      }
+    },
+    {
+      "arquivo": "monitoria_regulamento.md",
+      "titulo": "Regulamento do Programa de Monitoria — Centro UNIVERSO Goiânia",
+      "origem": "Universidade Salgado de Oliveira",
+      "url": "https://universo.edu.br/wp-content/uploads/2025/05/Regulamento-do-Programa-de-Monitoria.pdf",
+      "atualizado_em": "",
+      "categoria": "documento",
+      "extrator": "pypdf",
+      "original": "uploads/monitoria_regulamento.pdf",
+      "abrangencia": "Centro UNIVERSO Goiânia",
+      "indexar": false,
+      "paginas": 6,
+      "sha256": "e8ae357fc12af00eebe862de5a71bd06e6f376533786757b791ec45b0bb5f222",
+      "ingerido_em": "2026-11-22",
+      "vigencia": "Documento do Centro UNIVERSO Goiânia; aplicação a São Gonçalo não confirmada"
+    },
+    {
+      "arquivo": "monitoria_sg_2026_2.md",
+      "titulo": "Edital de Monitoria — São Gonçalo 2026.2",
+      "origem": "Universidade Salgado de Oliveira",
+      "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-de-Monitoria-Universo-SG.pdf",
+      "atualizado_em": "",
+      "categoria": "documento",
+      "extrator": "pypdf + OCR Windows",
+      "original": "uploads/monitoria_sg_2026_2.pdf",
+      "abrangencia": "São Gonçalo • presencial",
+      "paginas": 13,
+      "sha256": "9499567503f59e18933adc011766f70050160ebe2ea4378b3e3800f4213009f2",
+      "ingerido_em": "2026-11-22",
+      "vigencia": "2026.2, campus São Gonçalo, presencial"
+    },
+    {
+      "arquivo": "pic_2026_2027.md",
+      "titulo": "Edital do Programa de Iniciação Científica 2026/2027",
+      "origem": "Universidade Salgado de Oliveira",
+      "url": "https://universo.edu.br/wp-content/uploads/2026/06/Edital-PIC-UNIVERSO-l-2026.pdf",
+      "atualizado_em": "",
+      "categoria": "documento",
+      "extrator": "pypdf + OCR Windows",
+      "original": "uploads/pic_2026_2027.pdf",
+      "abrangencia": "Institucional • 2026/2027",
+      "paginas": 9,
+      "sha256": "4295c8504333f2b824f475e80f7abadf09b1eb18ce48ffcc20df46152c49ecc1",
+      "ingerido_em": "2026-11-22",
+      "vigencia": "2026/2027, PIC-UNIVERSO"
+    },
+    {
+      "arquivo": "meta_universo.md",
+      "titulo": "Manual para Elaboração de Trabalhos Acadêmicos (META)",
+      "origem": "Universidade Salgado de Oliveira",
+      "url": "https://universo.edu.br/wp-content/uploads/2024/04/Manual-para-elaboracao-de-Trabalhos-Academicos.pdf",
+      "atualizado_em": "",
+      "categoria": "documento",
+      "extrator": "pypdf",
+      "original": "uploads/meta_universo.pdf",
+      "abrangencia": "Institucional",
+      "paginas": 32,
+      "sha256": "7c87aa9d054e8df28ea75ac934b030438258373563a958c62f894ce77e79608d",
+      "ingerido_em": "2026-11-22",
+      "vigencia": "3ª edição reformulada, 2024"
+    }
+  ],
+  "pendentes": [
+    {
+      "documento": "Regulamentos de TCC, estágio e monitoria aplicáveis ao curso de Sistemas de Informação em São Gonçalo",
+      "categoria": "regulamentos_do_curso",
+      "onde_obter": "Coordenação do curso ou AVA, para confirmar a versão aplicável ao campus São Gonçalo"
+    }
+  ]
+}
